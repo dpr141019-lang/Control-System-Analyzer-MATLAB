@@ -48,6 +48,10 @@ A MATLAB App Designer application for analyzing continuous-time control systems 
 * System comparison
 * Closed-loop analysis
 
+## Screenshot
+
+![Control System Analyzer](screenshot.png)
+
 ## Author
 
 David Pugès Rovira
